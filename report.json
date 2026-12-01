@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T21:27:50.199229+00:00",
+  "updated_at": "2026-12-01T02:37:39.142101+00:00",
   "report_type": "SEC investigative screening v3",
   "status": "screening_only",
   "companies_scanned": 503,
@@ -10,7 +10,7 @@
     "entered_top10": [],
     "exited_top10": [],
     "early_warnings": [],
-    "new_filings": 1,
+    "new_filings": 0,
     "baseline_available": true
   },
   "companies": [
@@ -71,20 +71,10 @@
           "url": "https://www.sec.gov/Archives/edgar/data/2041610/000110465926112829/tm2626659d2_8k.htm"
         }
       ],
-      "previous_score": 49,
-      "score_change": 1,
+      "previous_score": 50,
+      "score_change": 0,
       "new_to_top10": false,
-      "new_filings": [
-        {
-          "date": "2026-11-27",
-          "form": "8-K",
-          "items": "1.02,8.01,9.01",
-          "description": "Termination of a material agreement",
-          "text_signals": [],
-          "score": 16,
-          "url": "https://www.sec.gov/Archives/edgar/data/2041610/000110465926132332/tm2626659d16_8k.htm"
-        }
-      ],
+      "new_filings": [],
       "early_warning": false
     },
     {
