@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T15:08:33.569608+00:00",
+  "updated_at": "2026-12-04T20:59:36.952846+00:00",
   "report_type": "SEC investigative screening v3",
   "status": "screening_only",
   "companies_scanned": 503,
@@ -7,19 +7,10 @@
   "forecast_status": "not_calibrated",
   "methodology": "Heuristic review priorities based on SEC filing items and unverified text signals; not allegations or price forecasts.",
   "changes": {
-    "entered_top10": [
-      "AES",
-      "TECH"
-    ],
-    "exited_top10": [
-      "KMB",
-      "MKC"
-    ],
-    "early_warnings": [
-      "AES",
-      "TECH"
-    ],
-    "new_filings": 2,
+    "entered_top10": [],
+    "exited_top10": [],
+    "early_warnings": [],
+    "new_filings": 0,
     "baseline_available": true
   },
   "companies": [
@@ -161,21 +152,11 @@
           "url": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000153/aes-20260914.htm"
         }
       ],
-      "previous_score": 10,
-      "score_change": 36,
-      "new_to_top10": true,
-      "new_filings": [
-        {
-          "date": "2026-12-02",
-          "form": "8-K",
-          "items": "2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",
-          "description": "Exchange listing compliance notice; Director or executive change",
-          "text_signals": [],
-          "score": 45,
-          "url": "https://www.sec.gov/Archives/edgar/data/874761/000114036126046489/ef20086798_8k.htm"
-        }
-      ],
-      "early_warning": true
+      "previous_score": 46,
+      "score_change": 0,
+      "new_to_top10": false,
+      "new_filings": [],
+      "early_warning": false
     },
     {
       "ticker": "GM",
@@ -234,21 +215,11 @@
           "url": "https://www.sec.gov/Archives/edgar/data/842023/000114036126046493/ef20086889_8k.htm"
         }
       ],
-      "previous_score": 0,
-      "score_change": 45,
-      "new_to_top10": true,
-      "new_filings": [
-        {
-          "date": "2026-12-02",
-          "form": "8-K",
-          "items": "1.02,2.01,3.01,3.03,5.01,5.02,5.03,7.01,9.01",
-          "description": "Termination of a material agreement; Exchange listing compliance notice; Director or executive change",
-          "text_signals": [],
-          "score": 45,
-          "url": "https://www.sec.gov/Archives/edgar/data/842023/000114036126046493/ef20086889_8k.htm"
-        }
-      ],
-      "early_warning": true
+      "previous_score": 45,
+      "score_change": 0,
+      "new_to_top10": false,
+      "new_filings": [],
+      "early_warning": false
     },
     {
       "ticker": "HLT",
