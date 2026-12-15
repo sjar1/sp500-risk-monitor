@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:58:00.392094+00:00",
+  "updated_at": "2026-12-15T10:10:24.110538+00:00",
   "report_type": "SEC investigative screening v3",
   "status": "screening_only",
   "companies_scanned": 503,
@@ -7,16 +7,10 @@
   "forecast_status": "not_calibrated",
   "methodology": "Heuristic review priorities based on SEC filing items and unverified text signals; not allegations or price forecasts.",
   "changes": {
-    "entered_top10": [
-      "IP"
-    ],
-    "exited_top10": [
-      "AMCR"
-    ],
-    "early_warnings": [
-      "IP"
-    ],
-    "new_filings": 1,
+    "entered_top10": [],
+    "exited_top10": [],
+    "early_warnings": [],
+    "new_filings": 0,
     "baseline_available": true
   },
   "companies": [
@@ -281,24 +275,11 @@
           "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026075971/ip-20261122.htm"
         }
       ],
-      "previous_score": 10,
-      "score_change": 27,
-      "new_to_top10": true,
-      "new_filings": [
-        {
-          "date": "2026-12-11",
-          "form": "8-K",
-          "items": "2.01,2.06,5.02,7.01,9.01",
-          "description": "Material impairment; Director or executive change",
-          "text_signals": [
-            "Disagreement reference",
-            "Resignation reference"
-          ],
-          "score": 36,
-          "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026078650/ip-20261207.htm"
-        }
-      ],
-      "early_warning": true
+      "previous_score": 37,
+      "score_change": 0,
+      "new_to_top10": false,
+      "new_filings": [],
+      "early_warning": false
     },
     {
       "ticker": "ALB",
