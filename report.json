@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:14:40.875379+00:00",
+  "updated_at": "2026-12-17T17:57:37.207350+00:00",
   "report_type": "SEC investigative screening v3",
   "status": "screening_only",
   "companies_scanned": 503,
@@ -7,16 +7,10 @@
   "forecast_status": "not_calibrated",
   "methodology": "Heuristic review priorities based on SEC filing items and unverified text signals; not allegations or price forecasts.",
   "changes": {
-    "entered_top10": [
-      "SYY"
-    ],
-    "exited_top10": [
-      "RMD"
-    ],
-    "early_warnings": [
-      "SYY"
-    ],
-    "new_filings": 2,
+    "entered_top10": [],
+    "exited_top10": [],
+    "early_warnings": [],
+    "new_filings": 0,
     "baseline_available": true
   },
   "companies": [
@@ -140,21 +134,11 @@
           "url": "https://www.sec.gov/Archives/edgar/data/96021/000009602126000030/syy-20260814.htm"
         }
       ],
-      "previous_score": 14,
-      "score_change": 35,
-      "new_to_top10": true,
-      "new_filings": [
-        {
-          "date": "2026-12-16",
-          "form": "8-K",
-          "items": "2.01,3.01,3.03,5.02,5.03,7.01,9.01",
-          "description": "Exchange listing compliance notice; Director or executive change",
-          "text_signals": [],
-          "score": 45,
-          "url": "https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/tm2631345d29_8k.htm"
-        }
-      ],
-      "early_warning": true
+      "previous_score": 49,
+      "score_change": 0,
+      "new_to_top10": false,
+      "new_filings": [],
+      "early_warning": false
     },
     {
       "ticker": "GM",
@@ -195,20 +179,10 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526437768/d128847d8k.htm"
         }
       ],
-      "previous_score": 46,
-      "score_change": 1,
+      "previous_score": 47,
+      "score_change": 0,
       "new_to_top10": false,
-      "new_filings": [
-        {
-          "date": "2026-12-15",
-          "form": "8-K",
-          "items": "5.02,7.01,9.01",
-          "description": "Director or executive change",
-          "text_signals": [],
-          "score": 10,
-          "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312526496757/d172624d8k.htm"
-        }
-      ],
+      "new_filings": [],
       "early_warning": false
     },
     {
