@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:10:05.323244+00:00",
+  "updated_at": "2026-12-22T19:28:00.670833+00:00",
   "report_type": "SEC investigative screening v3",
   "status": "screening_only",
   "companies_scanned": 503,
@@ -7,16 +7,10 @@
   "forecast_status": "not_calibrated",
   "methodology": "Heuristic review priorities based on SEC filing items and unverified text signals; not allegations or price forecasts.",
   "changes": {
-    "entered_top10": [
-      "KMB"
-    ],
-    "exited_top10": [
-      "SYY"
-    ],
-    "early_warnings": [
-      "KMB"
-    ],
-    "new_filings": 1,
+    "entered_top10": [],
+    "exited_top10": [],
+    "early_warnings": [],
+    "new_filings": 0,
     "baseline_available": true
   },
   "companies": [
@@ -382,8 +376,8 @@
           "url": "https://www.sec.gov/Archives/edgar/data/915913/000114036126035623/ef20081522_8k.htm"
         }
       ],
-      "previous_score": 34,
-      "score_change": -1,
+      "previous_score": 33,
+      "score_change": 0,
       "new_to_top10": false,
       "new_filings": [],
       "early_warning": false
@@ -466,21 +460,11 @@
           "url": "https://www.sec.gov/Archives/edgar/data/55785/000110465926112571/tm2626685d1_8k.htm"
         }
       ],
-      "previous_score": 25,
-      "score_change": 1,
-      "new_to_top10": true,
-      "new_filings": [
-        {
-          "date": "2026-12-18",
-          "form": "8-K",
-          "items": "5.02",
-          "description": "Director or executive change",
-          "text_signals": [],
-          "score": 10,
-          "url": "https://www.sec.gov/Archives/edgar/data/55785/000162828026080397/kmb-20261217.htm"
-        }
-      ],
-      "early_warning": true
+      "previous_score": 26,
+      "score_change": 0,
+      "new_to_top10": false,
+      "new_filings": [],
+      "early_warning": false
     }
   ]
 }
